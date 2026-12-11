@@ -1,6 +1,6 @@
 cask "wardlume" do
-  version "1.9.0"
-  sha256 "1cee8953f6ce7a97ef7cff205463253075f0f2c7c6d9af2382d22196f6d26b40"
+  version "2.0.0"
+  sha256 "4ac1d565af41e18fe9b9f0d1355ca184c4feecc01ef0de89c9eaf902aae5fe90"
 
   url "https://github.com/arpitagarwal1301/wardlume/releases/download/v#{version}/Wardlume-#{version}.pkg"
   name "Wardlume"
