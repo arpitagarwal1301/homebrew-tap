@@ -18,12 +18,8 @@ brew install --cask hoverask
 
 ## Wardlume
 
-[Wardlume](https://github.com/arpitagarwal1301/wardlume) is a macOS menu-bar ward for botsitting your AI agents:
+[Wardlume](https://github.com/arpitagarwal1301/wardlume) is a macOS menu-bar ward for botsitting your AI agents.
 
-```sh
-brew tap arpitagarwal1301/tap
-brew trust arpitagarwal1301/tap
-brew install --cask wardlume
-```
+**Deprecated here:** install Wardlume from [its website](https://wardlume.shipronin.com/download) (.pkg or .dmg). It updates itself, including copies installed with this cask.
 
 These casks install from release `.pkg` files, so apps open without the Gatekeeper "damaged" prompt that can appear with unsigned `.dmg` downloads. No `xattr` step is needed.

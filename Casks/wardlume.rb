@@ -7,6 +7,9 @@ cask "wardlume" do
   desc "Lock input behind a glass shield while your AI agents keep working"
   homepage "https://github.com/arpitagarwal1301/wardlume"
 
+  # Wardlume is now installed from its website (.pkg or .dmg) and updates itself.
+  deprecate! date: "2026-12-12", because: "is now installed from https://wardlume.shipronin.com/download and updates itself"
+
   livecheck do
     url :url
     strategy :github_latest
